@@ -8,6 +8,9 @@ scanner
 parser
 compilador
 a.out
+*
+!*.*
+!*/
 
 # Arquivos gerados pelo Flex
 lex.yy.c
@@ -139,4 +142,4 @@ dkms.conf
 # =========================
 # Material de exemplo
 # =========================
-Exemplos_FLEX/
+Exemplos*
