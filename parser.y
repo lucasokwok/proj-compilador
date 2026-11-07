@@ -15,11 +15,11 @@ extern int erro_lexico;
 
 %start programa
 
-%token NUM ID ELSE IF INT RETURN VOID WHILE
-%token ADD SUB MUL DIV
-%token LT LE GT GE EQ NE ASSIGN
-%token SEMI COMMA L_PAR R_PAR L_COL R_COL LKEY RKEY
-%token ERR
+%token NUM ID ELSE IF INT RETURN VOID WHILE    
+%token ADD SUB MUL DIV                               /* + - * / */
+%token LT LE GT GE EQ NE ASSIGN                      /* < <= > >= == != = */
+%token SEMI COMMA L_PAR R_PAR L_COL R_COL LKEY RKEY  /* ; , ( ) [ ] { } */
+%token ERR                                           /* erro lexico */
 
 %%
 
