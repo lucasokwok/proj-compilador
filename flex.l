@@ -38,6 +38,7 @@
 
 #define CMT_START  29
 #define CMT_END    30
+#define ENTER      31
 %}
 
 DIGITO  [0-9]
@@ -79,8 +80,8 @@ LETRA   [a-zA-Z]
 "]"             return R_COL;
 "{"             return LKEY;
 "}"             return RKEY;
-
-[ \t\n]+        ; /* \t => TAB e \n => Quebra de Linha */
+"\n"            return ENTER;
+[ \t]+        ; /* \t => TAB e \n => Quebra de Linha */
 
 <<EOF>>         return END;
 
@@ -211,6 +212,7 @@ int main(int argc, char *argv[])
             case RKEY:   printf("} ");      break;
 
             case ERR:    printf("ERR ");    break;
+            case ENTER:  printf("\n");      break;
         }
     }
 
