@@ -1,3 +1,4 @@
+%define parse.error verbose
 %{
 /* Lucas de Oliveira Kwok - 163919 */
 /* Anderson Oliveira - 136116 */
@@ -217,5 +218,6 @@ void yyerror(const char *msg)
     else
     {
         fprintf(stderr, "ERRO SINTÁTICO: %s LINHA: %d\n", yytext, yylineno);
+        //fprintf(stderr, "ERRO SINTÁTICO: %s (Detalhe: %s) LINHA: %d\n", yytext, msg, yylineno);
     }
 }
